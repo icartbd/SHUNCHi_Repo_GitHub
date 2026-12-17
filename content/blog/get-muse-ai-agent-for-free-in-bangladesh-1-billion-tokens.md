@@ -5,7 +5,7 @@ date: 2026-11-30
 updated: 2026-12-17
 lang: en
 tags: Muse AI, Muse AI Agent, 1 Billion Tokens, AI Tools, Free AI, AI Agent Bangladesh, Muse AI Account, English AI Guide
-cover: assets/blog/get-muse-ai-agent-for-free-in-bangladesh-1-billion-tokens/cover.webp
+cover: assets/blog/get-muse-ai-agent-for-free-in-bangladesh-1-billion-tokens/cover.svg
 ---
 
 ## Need a Personal AI Agent? **Get your own Muse AI Agent with 1 Billion Tokens for free, right from Bangladesh!**

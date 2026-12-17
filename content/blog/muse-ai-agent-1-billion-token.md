@@ -5,7 +5,7 @@ date: 2026-11-30
 updated: 2026-12-17
 lang: bn
 tags: Muse AI, Muse AI Agent, 1 Billion Token, AI Tools, Free AI, AI Agent Bangladesh, Muse AI Account, Bangla AI Guide
-cover: assets/blog/muse-ai-agent-1-billion-token/cover.webp
+cover: assets/blog/muse-ai-agent-1-billion-token/cover.svg
 ---
 
 ### ব্যক্তিগত Ai Agent প্রয়োজন?
